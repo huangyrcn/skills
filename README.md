@@ -1,5 +1,12 @@
 # myskills
 
+> [!IMPORTANT]
+> 本仓库已于 2026-08-20 归档，不再继续维护。论文工作流请迁移到
+> [`paper-skills`](https://github.com/huangyrcn/paper-skills)，网页搜索与抓取请迁移到
+> [`web-kit`](https://github.com/huangyrcn/web-kit)，统一安装入口见
+> [`toolshed`](https://github.com/huangyrcn/toolshed)。仓库继续公开仅用于保留旧安装链接和
+> `skill-manager` 的历史实现。
+
 个人 Claude Code skills 集合。
 
 ## Skills
